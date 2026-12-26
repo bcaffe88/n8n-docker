@@ -1,4 +1,4 @@
-FROM n8nio/n8n:2.1.1
+FROM n8nio/n8n:2.50.9
 
 # Configurações do n8n
 ENV N8N_PROTOCOL=https
